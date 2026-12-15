@@ -12,7 +12,7 @@
 | [07 · Concurrency](07-concurrency/) | [Day 5 thread start and join](07-concurrency/Day5.java), executors, Future and CompletableFuture |
 | [08 · Inventory](08-inventory/) | Stock validation, custom exceptions and catalog sorting |
 
-The three assignment briefs sit beside their solutions as `.text` files.
+
 
 
 
