@@ -16,24 +16,3 @@ The three assignment briefs sit beside their solutions as `.text` files.
 
 
 
-## Three examples to explore
-
-| Example | Design decision | Result to check |
-| --- | --- | --- |
-| [Store inventory](08-inventory/JavaBasicsMiniProject.java) | Handle duplicate SKUs and insufficient stock separately. Sort the catalog by price. | Selling two USB hubs leaves eight. A rejected webcam sale leaves all four in stock. |
-| [Order analysis](05-streams/Day3.java) | Use one summary for count, total and average. Reuse a grouping method for cities and categories. | Ten orders total ₹1,88,500. Four delivered orders exceed ₹10,000 each. |
-| [Trip pricing](07-concurrency/AsyncFutureAndThreads.java) | Combine two simulated price calculations with `CompletableFuture.thenCombine`. | A $320 flight and a $180 hotel produce a $500 total. |
-
-## Run an example
-
-From the repository root, use a **JDK 21** installation. Each command runs a standalone program with built-in sample data.
-
-```sh
-java 08-inventory/JavaBasicsMiniProject.java
-java 05-streams/Day3.java
-java 07-concurrency/AsyncFutureAndThreads.java
-```
-
-
-
-
